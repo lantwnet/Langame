@@ -1,0 +1,25 @@
+{
+  "productName": "SimpleRust",
+  "version": "0.1.0",
+  "identifier": "com.simplerust.app",
+  "build": {
+    "frontendDist": "../dist",
+    "devUrl": "http://localhost:1420",
+    "beforeDevCommand": "npm run dev",
+    "beforeBuildCommand": "npm run build"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "SimpleRust",
+        "width": 900,
+        "height": 650,
+        "resizable": true,
+        "center": true
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  }
+}
